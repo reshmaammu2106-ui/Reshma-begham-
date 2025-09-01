@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reshma Begham R - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2 class="logo">Reshma</h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#biodata">Biodata</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="home-content">
+            <img src="profile.jpg" alt="Reshma Profile" class="profile-img">
+            <h1>Hi, I'm <span>Reshma Begham R</span></h1>
+            <h3>BCA Student | Aspiring Web Developer</h3>
+            <p>Passionate about coding and web development.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About Me</h2>
+        <p>Hi, I am Reshma. I am a college student studying BCA. I have completed my schooling and now I am learning and growing in the field of computer applications and programming.</p>
+        <p><strong>Education:</strong> Bachelor of Computer Applications (BCA)</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+        <div class="skill-bar">
+            <p>C</p>
+            <div class="progress"><div class="fill" style="width: 80%;"></div></div>
+        </div>
+        <div class="skill-bar">
+            <p>C++</p>
+            <div class="progress"><div class="fill" style="width: 70%;"></div></div>
+        </div>
+        <div class="skill-bar">
+            <p>Java</p>
+            <div class="progress"><div class="fill" style="width: 60%;"></div></div>
+        </div>
+        <p><strong>Area of Interest:</strong> Web Development</p>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+        <h2>Portfolio / Projects</h2>
+        <p>Projects coming soon...</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <h2>Services</h2>
+        <p>I am passionate about building responsive and user-friendly websites.</p>
+    </section>
+
+    <!-- Biodata Section -->
+    <section id="biodata" class="biodata-section">
+        <h2>Biodata</h2>
+        <ul>
+            <li><strong>Name:</strong> Reshma Begham R</li>
+            <li><strong>Education:</strong> BCA</li>
+            <li><strong>Skills:</strong> C, C++, Java</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <a href="biodata.pdf" download class="download-btn">Download Biodata</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Reshma Begham R | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
